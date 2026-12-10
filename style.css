@@ -12,8 +12,9 @@ body {
 }
 
 /* ---------- The header and navigation bar ---------- */
+/* UK blue, borrowed from uky.edu */
 header {
-  background-color: #7a4e8c;   /* plum */
+  background-color: #0033a0;
   color: white;
   padding: 20px 40px;
 }
@@ -49,13 +50,13 @@ main {
 }
 
 h2 {
-  color: #7a4e8c;
-  border-bottom: 2px solid #e0d4e6;
+  color: #0033a0;
+  border-bottom: 2px solid #d6e0f5;
   padding-bottom: 4px;
 }
 
 a {
-  color: #7a4e8c;
+  color: #0033a0;
 }
 
 /* ---------- The profile box on the homepage ---------- */
